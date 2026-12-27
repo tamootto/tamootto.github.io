@@ -5,10 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Leafborough Tails - Isabelle Rashkin</title>
 <link rel="icon" href="/favicon.ico" type="image/x-icon">
-
 <!-- GLightbox CSS -->
 <link href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css" rel="stylesheet">
-
 <style>
   /* Keep Times New Roman throughout the entire page. */
   *,
@@ -16,11 +14,9 @@
   *::after {
     font-family: "Times New Roman", Times, serif !important;
   }
-
   html, body, button, input, textarea, select, a {
     font-family: "Times New Roman", Times, serif;
   }
-
   body {
     font-family: "Times New Roman", Times, serif;
     margin: 0;
@@ -31,9 +27,7 @@
     position: relative;
     overflow-x: hidden;
   }
-
   /* FLOATING HEARTS */
-
   .heart {
     position: fixed;
     width: 20px;
@@ -45,7 +39,6 @@
     border-radius: 4px;
     z-index: 11;
   }
-
   .heart::before,
   .heart::after {
     content: "";
@@ -53,21 +46,18 @@
     background: pink;
     border-radius: 50%;
   }
-
   .heart::before {
     top: -50%;
     left: 0;
     width: 100%;
     height: 100%;
   }
-
   .heart::after {
     left: -50%;
     top: 0;
     width: 100%;
     height: 100%;
   }
-
   @keyframes float {
     0% {
       transform: translateY(100vh) rotate(45deg);
@@ -78,9 +68,7 @@
       opacity: 0;
     }
   }
-
   /* NAVBAR */
-
   nav {
     background-color: #000;
     padding: 1rem;
@@ -90,11 +78,9 @@
     z-index: 1000;
     text-align: center;
   }
-
   .nav-links {
     display: inline-block;
   }
-
   nav a {
     color: #fff;
     margin: 0 0.5rem;
@@ -104,13 +90,10 @@
     width: 120px;
     text-align: center;
   }
-
   nav a:hover {
     text-decoration: underline;
   }
-
   /* HAMBURGER */
-
   .menu-toggle {
     display: none;
     font-size: 1.8rem;
@@ -123,9 +106,7 @@
     top: 0.75rem;
     z-index: 2000;
   }
-
   /* SHARED SITE HEADER */
-
   header {
     position: relative;
     background-color: #f8c8dc;
@@ -135,21 +116,16 @@
     margin-top: 60px;
     z-index: 10;
   }
-
   header h1 {
     margin: 0.5rem 0;
   }
-
   header p {
     margin: 0.25rem 0;
   }
-
   header small {
     color: #555;
   }
-
   /* MAIN */
-
   main {
     padding: 2rem;
     max-width: 1200px;
@@ -157,16 +133,13 @@
     position: relative;
     z-index: 20;
   }
-
   /* WELCOME GRAPHIC */
-
   .welcome-section {
     display: flex;
     justify-content: center;
     align-items: center;
     margin-bottom: 3rem;
   }
-
   .welcome-graphic {
     display: block;
     width: 100%;
@@ -174,19 +147,14 @@
     height: auto;
     border-radius: 12px;
   }
-
   /* SECTION HEADINGS */
-
   section {
     margin-bottom: 3rem;
   }
-
   section h2 {
     margin-bottom: 1.5rem;
   }
-
   /* LEAFBOROUGH AT A GLANCE */
-
   .glance-container {
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
@@ -194,14 +162,12 @@
     align-items: start;
     text-align: left;
   }
-
   .glance-left {
     display: flex;
     flex-direction: column;
     gap: 1.5rem;
     min-width: 0;
   }
-
   .glance-text {
     width: 100%;
     background: rgba(255, 255, 255, 0.55);
@@ -211,21 +177,17 @@
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
     height: auto;
   }
-
   .glance-text h2 {
     text-align: center;
     margin-top: 0;
   }
-
   .glance-text p {
     line-height: 1.6;
     margin-bottom: 1rem;
   }
-
   .glance-text p:last-child {
     margin-bottom: 0;
   }
-
   .glance-mama {
     width: 100%;
     background: rgba(255, 255, 255, 0.55);
@@ -234,12 +196,10 @@
     box-sizing: border-box;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
   }
-
   .glance-mama a {
     display: block;
     width: 100%;
   }
-
   .glance-mama img {
     display: block;
     width: 100%;
@@ -248,7 +208,6 @@
     object-fit: contain;
     border-radius: 10px;
   }
-
   .glance-character {
     min-width: 0;
     width: 100%;
@@ -256,12 +215,10 @@
     justify-content: center;
     align-items: flex-start;
   }
-
   .glance-character a {
     display: block;
     width: 100%;
   }
-
   .glance-character img {
     display: block;
     width: 100%;
@@ -272,36 +229,29 @@
     border-radius: 12px;
     margin: 0 auto;
   }
-
   /* ABOUT LEAFBOROUGH */
-
   .about-section {
     max-width: 900px;
     margin-left: auto;
     margin-right: auto;
   }
-
   .about-section p {
     line-height: 1.7;
     margin-bottom: 1rem;
   }
-
   /* ARTWORK & CONCEPT ART */
-
   .artwork-grid {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: 1.5rem;
     align-items: start;
   }
-
   .artwork-card {
     background: rgba(255, 255, 255, 0.55);
     border-radius: 12px;
     padding: 1rem;
     box-sizing: border-box;
   }
-
   .artwork-card a {
     display: block;
     width: 100%;
@@ -309,7 +259,6 @@
     overflow: hidden;
     border-radius: 12px;
   }
-
   .artwork-card img {
     width: 100%;
     height: 100%;
@@ -317,17 +266,13 @@
     display: block;
     border-radius: 12px;
   }
-
   .artwork-card h3 {
     margin: 1rem 0 0.25rem;
   }
-
   /* COMICS */
-
   .comics-section {
     width: 100%;
   }
-
   .comic-card {
     display: flex;
     flex-direction: row;
@@ -340,38 +285,31 @@
     box-sizing: border-box;
     text-align: left;
   }
-
   .comic-image {
     flex: 1 1 45%;
     min-width: 0;
   }
-
   .comic-image a {
     display: block;
     cursor: pointer;
   }
-
   .comic-image img {
     display: block;
     width: 100%;
     height: auto;
     border-radius: 12px;
   }
-
   .comic-info {
     flex: 1 1 55%;
     min-width: 0;
   }
-
   .comic-info h3 {
     margin-top: 0;
     margin-bottom: 0.75rem;
   }
-
   .comic-info p {
     line-height: 1.6;
   }
-
   .read-comic {
     display: inline-block;
     margin-top: 0.75rem;
@@ -383,28 +321,22 @@
     border-radius: 8px;
     transition: transform 0.2s ease, opacity 0.2s ease;
   }
-
   .read-comic:hover {
     transform: translateY(-2px);
     opacity: 0.85;
   }
-
   /* COLOR EDITION BUTTON */
   .read-comic.color-version {
     background: #d9edcf;
   }
-
   /* FINAL CTA */
-
   .cta-section {
     max-width: 850px;
     margin: 4rem auto 2rem;
   }
-
   .cta-section p {
     line-height: 1.6;
   }
-
   .cta-button {
     display: inline-block;
     margin-top: 1rem;
@@ -415,13 +347,10 @@
     font-weight: bold;
     border-radius: 8px;
   }
-
   .cta-button:hover {
     text-decoration: underline;
   }
-
   /* FOOTER */
-
   footer {
     background-color: #222;
     color: #fff;
@@ -430,51 +359,40 @@
     position: relative;
     z-index: 10;
   }
-
   footer h3 {
     margin-bottom: 1rem;
   }
-
   .social-links {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
     gap: 1rem;
   }
-
   .social-links a {
     color: #f8c8dc;
     text-decoration: none;
     font-weight: bold;
   }
-
   .social-links a:hover {
     text-decoration: underline;
   }
-
   /* TABLET */
-
   @media (max-width: 1000px) {
     .artwork-grid {
       grid-template-columns: repeat(2, 1fr);
     }
-
     .glance-container {
       gap: 2rem;
     }
-
     .glance-character img {
       max-width: 450px;
     }
   }
-
   /* MOBILE */
-
   @media (max-width: 768px) {
     nav {
       padding: 1.5rem 1rem;
     }
-
     nav a {
       display: block;
       width: 100%;
@@ -482,11 +400,9 @@
       margin: 0;
       text-align: center;
     }
-
     .menu-toggle {
       display: block;
     }
-
     .nav-links {
       display: flex;
       flex-direction: column;
@@ -499,127 +415,101 @@
       left: 0;
       width: 100%;
     }
-
     .nav-links.show {
       max-height: 500px;
       transition: max-height 0.3s ease-in;
     }
-
     .heart {
       width: 12px;
       height: 12px;
     }
-
     main {
       padding: 1.25rem;
     }
-
     .welcome-graphic {
       width: 100%;
     }
-
     .glance-container {
       display: flex;
       flex-direction: column;
       gap: 1.5rem;
       align-items: stretch;
     }
-
     .glance-left {
       width: 100%;
       gap: 1.5rem;
     }
-
     .glance-text {
       width: 100%;
       padding: 1.25rem;
       height: auto;
     }
-
     .glance-mama {
       width: 100%;
       padding: 0.75rem;
     }
-
     .glance-mama img {
       width: 100%;
       max-height: none;
     }
-
     .glance-character {
       width: 100%;
     }
-
     .glance-character img {
       width: 100%;
       max-width: 100%;
       max-height: none;
     }
-
     .comic-card {
       flex-direction: column;
       gap: 1.5rem;
       padding: 1rem;
     }
-
     .comic-image,
     .comic-info {
       flex-basis: 100%;
       width: 100%;
     }
-
     .comic-info {
       text-align: center;
     }
-
     .artwork-grid {
       grid-template-columns: 1fr;
       gap: 1.5rem;
     }
-
     .artwork-card a {
       aspect-ratio: 1 / 1;
     }
-
     /* NATIVE COMIC LIGHTBOX - MOBILE */
-
     .comic-modal {
       padding: 10px;
     }
-
     .comic-modal-image {
       max-width: 94vw;
       max-height: calc(82vh - 90px);
     }
-
     .comic-modal-close {
       top: 8px;
       right: 8px;
       font-size: 36px;
     }
-
     .comic-modal-prev,
     .comic-modal-next {
       font-size: 30px;
       padding: 10px 13px;
     }
-
     .comic-modal-prev {
       left: 6px;
     }
-
     .comic-modal-next {
       right: 6px;
     }
-
     .comic-modal-caption {
       font-size: 14px;
       max-width: 90vw;
     }
   }
-
   /* NATIVE COMIC LIGHTBOX */
-
   .comic-modal {
     display: none;
     position: fixed;
@@ -631,11 +521,9 @@
     padding: 20px;
     box-sizing: border-box;
   }
-
   .comic-modal.show {
     display: flex;
   }
-
   .comic-modal-content {
     position: relative;
     width: 100%;
@@ -647,7 +535,6 @@
     box-sizing: border-box;
     gap: 10px;
   }
-
   .comic-modal-image {
     max-width: 88vw;
     max-height: calc(88vh - 100px);
@@ -656,7 +543,6 @@
     object-fit: contain;
     display: block;
   }
-
   .comic-modal-close,
   .comic-modal-prev,
   .comic-modal-next {
@@ -668,7 +554,6 @@
     cursor: pointer;
     font-family: "Times New Roman", Times, serif;
   }
-
   .comic-modal-close {
     top: 15px;
     right: 20px;
@@ -677,7 +562,6 @@
     padding: 4px 12px;
     border-radius: 8px;
   }
-
   .comic-modal-prev,
   .comic-modal-next {
     top: 50%;
@@ -687,21 +571,17 @@
     padding: 12px 18px;
     border-radius: 8px;
   }
-
   .comic-modal-prev {
     left: 18px;
   }
-
   .comic-modal-next {
     right: 18px;
   }
-
   .comic-modal-close:hover,
   .comic-modal-prev:hover,
   .comic-modal-next:hover {
     background: rgba(0, 0, 0, 0.8);
   }
-
   .comic-modal-caption {
     position: static;
     transform: none;
@@ -717,7 +597,6 @@
     max-width: min(85vw, 900px);
     box-sizing: border-box;
   }
-
   .comic-modal-counter {
     position: static;
     transform: none;
@@ -731,11 +610,8 @@
   }
 </style>
 </head>
-
 <body>
-
 <!-- FLOATING HEARTS -->
-
 <div class="heart" style="left:5%; animation-duration:12s;"></div>
 <div class="heart" style="left:15%; animation-duration:10s;"></div>
 <div class="heart" style="left:25%; animation-duration:14s;"></div>
@@ -746,12 +622,9 @@
 <div class="heart" style="left:75%; animation-duration:14s;"></div>
 <div class="heart" style="left:85%; animation-duration:9s;"></div>
 <div class="heart" style="left:95%; animation-duration:16s;"></div>
-
 <!-- NAVBAR -->
-
 <nav>
   <button class="menu-toggle" id="menu-toggle">&#9776;</button>
-
   <div class="nav-links" id="nav-links">
     <a href="index.html">Home</a>
     <a href="art.html">Original Visual Art</a>
@@ -763,25 +636,18 @@
     <a href="something-silly.html">Something Silly</a>
   </div>
 </nav>
-
 <!-- ARTIST HEADER -->
-
 <header>
   <h1>Isabelle "Bee" Rashkin</h1>
-
   <p>Multi-disciplinary artist based in Brooklyn, NYC</p>
-
   <p>
     <small>
       Interlochen Arts Academy 2018 / University of Wisconsin-Milwaukee 2022
     </small>
   </p>
 </header>
-
 <main>
-
   <!-- WELCOME GRAPHIC -->
-
   <section class="welcome-section">
     <img
       src="lbtailsheader.jpg"
@@ -789,32 +655,23 @@
       class="welcome-graphic"
     >
   </section>
-
   <!-- LEAFBOROUGH AT A GLANCE -->
-
   <section class="glance-container">
-
     <div class="glance-left">
-
       <div class="glance-text">
-
         <h2>Leafborough at a Glance</h2>
-
         <p>
           <strong>What is this?</strong>
           Coming of Age Fairy Tails
         </p>
-
         <p>
           <strong>When did you start?</strong>
           Summer of 2026
         </p>
-
         <p>
           <strong>Collaborators:</strong>
           Henry Wagner (editor/author) and Isabelle Rashkin (illustrator)
         </p>
-
         <p>
           <strong>How do I read it?</strong>
           <a href="https://isabellerashkin.com" target="_blank" rel="noopener noreferrer">My site</a>
@@ -822,7 +679,6 @@
           <a href="https://instagram.com/bee_original_art" target="_blank" rel="noopener noreferrer">Instagram</a>
           and physical zines!
         </p>
-
         <p>
           <strong>Where can I get physical zines?</strong>
           <a href="https://isabellerashkin.com/contact.html" target="_blank" rel="noopener noreferrer">
@@ -830,13 +686,9 @@
           </a>
           and physical zines are available throughout independent bookshops in NYC!
         </p>
-
       </div>
-
       <!-- MAMA BY THE SEA IMAGE -->
-
       <div class="glance-mama">
-
         <a
           href="mama by the sea comic.jpg"
           class="glightbox"
@@ -848,15 +700,10 @@
             alt="Mama by the Sea comic from Leafborough"
           >
         </a>
-
       </div>
-
     </div>
-
     <!-- CHARACTER TREE -->
-
     <div class="glance-character">
-
       <a
         href="lbcharactertree.jpg"
         class="glightbox"
@@ -868,17 +715,11 @@
           alt="Leafborough character tree"
         >
       </a>
-
     </div>
-
   </section>
-
   <!-- ABOUT LEAFBOROUGH -->
-
   <section class="about-section">
-
     <h2>What is Leafborough?</h2>
-
     <p>
       The town and story of Leafborough is inspired by endless whimsical
       tails of woodland creatures and their coming of age experiences no
@@ -886,36 +727,27 @@
       stories are all original ideas and materials by Henry Wagner and
       Isabelle Rashkin.
     </p>
-
     <p>
       The story follows The Ball Rabbit Family, Susan Duck Family, the Mayor
       and his wife, the Innkeeper and the Bartender, the landlords of the
       town, and more! All of them individually navigate their relationships
       and socio economic status in this quiet turn of the century city.
     </p>
-
     <p>
       Leafborough is more obsessed with the innovation of the world around
       them than focused on the application and acceleration of any specific
       technology.
     </p>
-
     <p>
       <em>
         "Everyday is a lovely day with ones you love in Leafborough."
       </em>
     </p>
-
   </section>
-
   <!-- ARTWORK & CONCEPT ART -->
-
   <section>
-
     <h2>Artwork &amp; Concept Art</h2>
-
     <div class="artwork-grid">
-
       <div class="artwork-card">
         <a
           href="gossip circle.jpg"
@@ -927,7 +759,6 @@
         </a>
         <h3>Gossip Circle</h3>
       </div>
-
       <div class="artwork-card">
         <a
           href="mamamrcroaksly.jpg"
@@ -939,7 +770,6 @@
         </a>
         <h3>Mama Mr. Croaksly</h3>
       </div>
-
       <div class="artwork-card">
         <a
           href="momentsinlb.jpg"
@@ -951,7 +781,6 @@
         </a>
         <h3>Moments in Leafborough</h3>
       </div>
-
       <div class="artwork-card">
         <a
           href="meetlint.jpg"
@@ -963,50 +792,33 @@
         </a>
         <h3>Meet Lint</h3>
       </div>
-
     </div>
-
   </section>
-
   <!-- COMICS -->
-
   <section class="comics-section">
-
     <h2>Comics</h2>
-
     <!-- COMIC #1 -->
-
     <div class="comic-card">
-
       <div class="comic-image">
-
         <a href="#" class="comic-cover" data-comic="comic01">
-
           <img
             src="Ed1-leafborough-pg1.jpg"
             alt="The Ball Rabbit Family and The First T.V. in Leafborough — Edition 1"
           >
-
         </a>
-
       </div>
-
       <div class="comic-info">
-
         <h3>
           <em>
             The Ball Rabbit Family and The First T.V. in Leafborough
           </em>
         </h3>
-
         <p><strong>Edition #1 — 2026</strong></p>
-
         <p>
           The first Leafborough story follows the Ball Rabbit Family as
           something new arrives in town and begins to change the way they
           experience everyday life.
         </p>
-
         <a
           href="#"
           class="read-comic"
@@ -1014,42 +826,28 @@
         >
           Read Comic →
         </a>
-
       </div>
-
     </div>
-
     <!-- COMIC #2 - NEW -->
-
     <div class="comic-card">
-
       <div class="comic-image">
-
         <a href="#" class="comic-cover" data-comic="comic02">
-
           <img
             src="LB comic 2 - Coverpage 1.jpg"
             alt="Leafborough Tails: What Does Puff Want to Be When He Grows Up?"
           >
-
         </a>
-
       </div>
-
       <div class="comic-info">
-
         <h3>
           <em>
             Leafborough Tails: What Does Puff Want to Be When He Grows Up?
           </em>
         </h3>
-
         <p><strong>Edition #2 — 2026</strong></p>
-
         <p>
           A new Leafborough adventure!
         </p>
-
         <a
           href="#"
           class="read-comic"
@@ -1057,9 +855,7 @@
         >
           Read Comic →
         </a>
-
         <br>
-
         <a
           href="#"
           class="read-comic color-version"
@@ -1067,90 +863,84 @@
         >
           Read in Color →
         </a>
-
       </div>
-
     </div>
-
+    <!-- COMIC #3 - NEW -->
+    <div class="comic-card">
+      <div class="comic-image">
+        <a href="#" class="comic-cover" data-comic="comic03">
+          <img
+            src="LB comic 3 - coverpage 1.jpg"
+            alt="Leafborough Tails — Edition 3"
+          >
+        </a>
+      </div>
+      <div class="comic-info">
+        <h3><em>Leafborough Tails: Edition #3</em></h3>
+        <p><strong>Edition #3 — 2026</strong></p>
+        <p>A new Leafborough adventure!</p>
+        <a
+          href="#"
+          class="read-comic"
+          data-comic="comic03"
+        >
+          Read Comic →
+        </a>
+      </div>
+    </div>
   </section>
-
   <!-- FINAL CTA -->
-
   <section class="cta-section">
-
     <h2>Interested in Leafborough?</h2>
-
     <p>
       Want to learn more about Leafborough, get a physical zine, or talk
       about the project? Feel free to reach out.
     </p>
-
     <a href="contact.html" class="cta-button">
       Contact Me
     </a>
-
   </section>
-
 </main>
-
 <!-- FOOTER -->
-
 <footer>
-
   <h3>Connect with me</h3>
-
   <div class="social-links">
-
     <a href="https://www.instagram.com/tamootto/" target="_blank" rel="noopener noreferrer">
       Instagram (Personal)
     </a>
-
     <a href="https://www.instagram.com/Bee_original_art/" target="_blank" rel="noopener noreferrer">
       Instagram (Music/Art)
     </a>
-
     <a href="https://x.com/tamoottopro" target="_blank" rel="noopener noreferrer">
       X (Twitter)
     </a>
-
     <a href="https://www.linkedin.com/in/isabelle-rashkin-82958228/" target="_blank" rel="noopener noreferrer">
       LinkedIn
     </a>
-
     <a href="mailto:ivrashkin@gmail.com">
       Email
     </a>
-
     <a href="https://open.spotify.com/artist/2TRjrme5uq3GM8qMF7y0QI" target="_blank" rel="noopener noreferrer">
       Spotify
     </a>
-
     <a href="https://www.youtube.com/channel/UCa9acPRSIGUmjgn54hz17eA" target="_blank" rel="noopener noreferrer">
       YouTube Music
     </a>
-
     <a href="https://music.apple.com/ca/artist/isabelle-bee-rashkin/1773658949" target="_blank" rel="noopener noreferrer">
       Apple Music
     </a>
-
     <a href="https://www.backstage.com/u/isabelle-rashkin/" target="_blank" rel="noopener noreferrer">
       Backstage
     </a>
-
   </div>
-
 </footer>
-
 <!-- NATIVE COMIC LIGHTBOX -->
-
 <div
   class="comic-modal"
   id="comic-modal"
   aria-hidden="true"
 >
-
   <div class="comic-modal-content">
-
     <button
       type="button"
       class="comic-modal-close"
@@ -1159,7 +949,6 @@
     >
       &times;
     </button>
-
     <button
       type="button"
       class="comic-modal-prev"
@@ -1168,14 +957,12 @@
     >
       &#10094;
     </button>
-
     <img
       id="comic-modal-image"
       class="comic-modal-image"
       src=""
       alt=""
     >
-
     <button
       type="button"
       class="comic-modal-next"
@@ -1184,33 +971,23 @@
     >
       &#10095;
     </button>
-
     <div
       class="comic-modal-caption"
       id="comic-modal-caption"
     ></div>
-
     <div
       class="comic-modal-counter"
       id="comic-modal-counter"
     >
       Page 1 of 8
     </div>
-
   </div>
-
 </div>
-
 <!-- GLIGHTBOX JS -->
-
 <script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
-
 <script>
-
   /* GLIGHTBOX FOR SITE ARTWORK */
-
   if (typeof GLightbox === 'function') {
-
     GLightbox({
       selector: '.glightbox',
       loop: true,
@@ -1218,26 +995,18 @@
       closeOnOutsideClick: true,
       touchNavigation: true
     });
-
   }
-
-
   /* =========================================
      NATIVE COMIC LIGHTBOX
      SUPPORTS BOTH COMICS
      ========================================= */
-
   (function () {
-
     /*
       COMIC #1
       Original filenames and captions preserved.
     */
-
     const comics = {
-
       comic01: {
-
         pages: [
           'Ed1-leafborough-pg1.jpg',
           'ed1-leafborough-pg2.jpg',
@@ -1248,7 +1017,6 @@
           'ed1-leafborough-pg7.jpg',
           'ed1-leafborough-pg8.jpg'
         ],
-
         captions: [
           'The Ball Rabbit Family and The First T.V. in Leafborough — Cover',
           'The Ball Rabbit Family and The First T.V. in Leafborough — Page 2',
@@ -1259,18 +1027,13 @@
           'The Ball Rabbit Family and The First T.V. in Leafborough — Page 7',
           'The Ball Rabbit Family and The First T.V. in Leafborough — Back/Front Cover'
         ]
-
       },
-
-
       /*
         COMIC #2
         New Puff story.
         Cover is also Page 1.
       */
-
       comic02: {
-
         pages: [
           'LB comic 2 - Coverpage 1.jpg',
           'LB comic 2 - Coverpage 2.jpg',
@@ -1282,7 +1045,6 @@
           'LB comic 2 - Coverpage 8.jpg',
           'LB comic 2 - Coverback.jpg'
         ],
-
         captions: [
           'Leafborough Tails: What Does Puff Want to Be When He Grows Up? — Cover',
           'Leafborough Tails: What Does Puff Want to Be When He Grows Up? — Page 2',
@@ -1294,16 +1056,12 @@
           'Leafborough Tails: What Does Puff Want to Be When He Grows Up? — Page 8',
           'Leafborough Tails: What Does Puff Want to Be When He Grows Up? — Back Cover'
         ]
-
       },
-
       /*
         COMIC #2 — COLOR EDITION
         Separate image set; uses the same comic lightbox.
       */
-
       comic02color: {
-
         pages: [
           'LB Comic 2 COLOR - Coverpage 1.png',
           'LB Comic 2 COLOR - Coverpage 2+3.png',
@@ -1312,7 +1070,6 @@
           'LB comic 2 COLOR - Coverpage 7.png',
           'LB comic 2 COLOR - Coverback.png'
         ],
-
         captions: [
           'Leafborough Tails: What Does Puff Want to Be When He Grows Up? — Color Cover',
           'Color Edition — Pages 2–3',
@@ -1321,227 +1078,140 @@
           'Color Edition — Page 7',
           'Leafborough Tails: What Does Puff Want to Be When He Grows Up? — Color Back Cover'
         ]
-
-      }
-
+      },
+      /*
+        COMIC #3
+        Seven coverpage images plus the back cover.
+      */
+      comic03: {
+        pages: [
+          'LB comic 3 - coverpage 1.jpg',
+          'LB comic 3 - coverpage 2.jpg',
+          'LB comic 3 - coverpage 3.jpg',
+          'LB comic 3 - coverpage 4.jpg',
+          'LB comic 3 - coverpage 5.jpg',
+          'LB comic 3 - coverpage 6.jpg',
+          'LB comic 3 - coverpage 7.jpg',
+          'LB comic 3 - coverback.jpg'
+        ],
+        captions: [
+          'Leafborough Tails: Edition #3 — Cover',
+          'Leafborough Tails: Edition #3 — Page 2',
+          'Leafborough Tails: Edition #3 — Page 3',
+          'Leafborough Tails: Edition #3 — Page 4',
+          'Leafborough Tails: Edition #3 — Page 5',
+          'Leafborough Tails: Edition #3 — Page 6',
+          'Leafborough Tails: Edition #3 — Page 7',
+          'Leafborough Tails: Edition #3 — Back Cover'
+        ]
+      },
     };
-
-
     const modal = document.getElementById('comic-modal');
     const image = document.getElementById('comic-modal-image');
     const counter = document.getElementById('comic-modal-counter');
     const caption = document.getElementById('comic-modal-caption');
-
     const close = document.getElementById('comic-modal-close');
     const prev = document.getElementById('comic-modal-prev');
     const next = document.getElementById('comic-modal-next');
-
     let current = 0;
     let activeComic = null;
-
-
     /* DISPLAY A PAGE */
-
     function showPage(index) {
-
       if (!activeComic) return;
-
       const comic = comics[activeComic];
-
       if (index < 0) {
         index = comic.pages.length - 1;
       }
-
       if (index >= comic.pages.length) {
         index = 0;
       }
-
       current = index;
-
       image.src = comic.pages[current];
-
       image.alt = comic.captions[current];
-
       caption.textContent = comic.captions[current];
-
       counter.textContent =
         'Page ' + (current + 1) + ' of ' + comic.pages.length;
-
     }
-
-
     /* OPEN A SELECTED COMIC */
-
     function openComic(comicId) {
-
       if (!comics[comicId]) return;
-
       activeComic = comicId;
-
       showPage(0);
-
       modal.classList.add('show');
-
       modal.setAttribute('aria-hidden', 'false');
-
       document.body.style.overflow = 'hidden';
-
     }
-
-
     /* CLOSE LIGHTBOX */
-
     function closeComic() {
-
       modal.classList.remove('show');
-
       modal.setAttribute('aria-hidden', 'true');
-
       image.src = '';
-
       document.body.style.overflow = '';
-
       activeComic = null;
-
     }
-
-
     /* CONNECT ALL COMIC COVERS AND READ BUTTONS */
-
     document.querySelectorAll('[data-comic]').forEach(function (link) {
-
       link.addEventListener('click', function (e) {
-
         e.preventDefault();
-
         const comicId = link.getAttribute('data-comic');
-
         openComic(comicId);
-
       });
-
     });
-
-
     /* CLOSE BUTTON */
-
     if (close) {
-
       close.addEventListener('click', closeComic);
-
     }
-
-
     /* PREVIOUS PAGE */
-
     if (prev) {
-
       prev.addEventListener('click', function (e) {
-
         e.stopPropagation();
-
         showPage(current - 1);
-
       });
-
     }
-
-
     /* NEXT PAGE */
-
     if (next) {
-
       next.addEventListener('click', function (e) {
-
         e.stopPropagation();
-
         showPage(current + 1);
-
       });
-
     }
-
-
     /* CLICK OUTSIDE IMAGE TO CLOSE */
-
     if (modal) {
-
       modal.addEventListener('click', function (e) {
-
         if (e.target === modal) {
-
           closeComic();
-
         }
-
       });
-
     }
-
-
     /* KEYBOARD NAVIGATION */
-
     document.addEventListener('keydown', function (e) {
-
       if (!modal || !modal.classList.contains('show')) {
-
         return;
-
       }
-
       if (e.key === 'Escape') {
-
         closeComic();
-
       }
-
       if (e.key === 'ArrowLeft') {
-
         showPage(current - 1);
-
       }
-
       if (e.key === 'ArrowRight') {
-
         showPage(current + 1);
-
       }
-
     });
-
   })();
-
-
   /* MOBILE NAVIGATION */
-
   const menuToggle = document.getElementById("menu-toggle");
-
   const navLinks = document.getElementById("nav-links");
-
-
   if (menuToggle && navLinks) {
-
     menuToggle.addEventListener("click", () => {
-
       navLinks.classList.toggle("show");
-
     });
-
-
     document.querySelectorAll("#nav-links a").forEach(link => {
-
       link.addEventListener("click", () => {
-
         navLinks.classList.remove("show");
-
       });
-
     });
-
   }
-
 </script>
-
 </body>
 </html>
-
